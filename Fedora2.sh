@@ -336,6 +336,11 @@ kubectl get pods --all-namespaces
 echo "################################################################################################"
 echo "#### Install Calico ####"
 echo "################################################################################################"
+# what is Pod Network (Calico) and why we need to install?
+# Calico is a networking plugin used in Kubernetes to allow pods (containers) to communicate with each other across different nodes.
+# Kubernetes doesn’t provide built-in networking, so we need something like Calico to create a secure and scalable network between pods.
+# It sets up routes and rules that let pods talk to each other, and also helps control which pods are allowed to connect using network policies.
+# Without installing a pod network like Calico, your Kubernetes cluster won’t be able to run workloads properly because the pods won’t be able to reach each other.
 #Install Calico
 
 
